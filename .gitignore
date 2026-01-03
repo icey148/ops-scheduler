@@ -1,0 +1,3 @@
+./fontend/ops-scheduler-frontend/node_modules/
+./pg_data
+./docker-compose.yaml
